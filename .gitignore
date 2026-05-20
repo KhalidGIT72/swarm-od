@@ -1,0 +1,27 @@
+# Credentials
+.env
+
+# Orekit data
+orekit-data.zip
+orekit-data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Old versions
+Archive/
+
+# Raw SP3 data
+Data_sp3/
+
+# OS
+Thumbs.db
